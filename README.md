@@ -53,8 +53,8 @@ Scrum — фреймворк итеративной и инкременталь�
 ## Документация и ссылки
 
 - 📖 **Wiki (база знаний):** [User Story Mapping, System Requirements, Glossary](https://github.com/grozdilov-dev/scrumflow-web/wiki)
-- 🗂 **Проект в ClickUp:** *(вставьте ссылку на проект)*
-- 🎨 **Интерактивный прототип Figma:** *(вставьте ссылку на прототип)*
+- 🗂 **Проект в ClickUp:** https://app.clickup.com/1500550000007120/v/l/1amqr2vfnyg-332
+- 🎨 **Интерактивный прототип Figma:** https://www.figma.com/design/vVxe9St6nY35zmUO0xyZ2R/soccerkid1323-s-team-library?node-id=0-1&p=f&t=3XlOAi2GZtTmR04P-0
 
 ---
 
